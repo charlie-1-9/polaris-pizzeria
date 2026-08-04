@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build output
+dist/
+build/
+target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+.factorypath
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+
+# Logs
+*.log
+npm-debug.log*
+
+# Angular
+.angular/
+
+# Compiled class files
+*.class
+
+# Maven
+Backend/target/
+
+# Environment
+.env
+.env.local
+
+# Screenshots (working)
+**/screenshots/

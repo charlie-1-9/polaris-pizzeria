@@ -1,0 +1,9 @@
+[build]
+  base = "appproyectoig2025"
+  command = "npm install && npm run build -- --configuration production"
+  publish = "dist/appproyectods2025/browser"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: polaris-backend
+    runtime: java
+    plan: free
+    buildCommand: mvn -B package -DskipTests
+    startCommand: java -jar target/backend-0.0.1-SNAPSHOT.jar
+    envVars:
+      - key: JAVA_VERSION
+        value: "21"
+      - key: DB_URL
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASS
+        sync: false
