@@ -14,3 +14,7 @@ services:
         sync: false
       - key: DB_PASS
         sync: false
+      - key: GMAIL_USER
+        sync: false
+      - key: GMAIL_PASSWORD
+        sync: false
